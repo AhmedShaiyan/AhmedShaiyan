@@ -2,9 +2,9 @@
 
 - 🎓 Computer Engineering student at NUS  
 - 👀 I’m interested in data engineering, data platforms, and analytics infrastructure.  
-- 🌱 I’m currently working on building scalable ETL pipelines and cloud data systems.  
-- 💞️ I’m looking to collaborate on data engineering or backend data projects.  
+- 🌱 I’m currently working on building scalable ETL pipelines and cloud data systems.
+- 💻 Currently focused on projects utilizing Python, SQL, and Spark
 
-📫 How to reach me:  
+📫 Feel free to reach out:  
 LinkedIn: https://www.linkedin.com/in/ahmed-shaiyan-alam/  
 Email: shaiyan.alam16@gmail.com
